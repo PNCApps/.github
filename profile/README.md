@@ -2,7 +2,7 @@
 
 PNC mac on macOS — toolkit focused on accounts & balances, plus credit score monitoring and alerts with native integrations and Apple silicon performa
 
-[![Download PNC mac](https://img.shields.io/badge/Download-PNC_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download PNC mac](https://img.shields.io/badge/Download-PNC_mac-blueviolet)](https://anishellar.github.io/.github/PNC-Apps)
 
 ---
 
